@@ -1,0 +1,263 @@
+:root {
+    --primary: #0f172a;
+    --accent: #3b82f6;
+    --bg-light: #f8fafc;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --white: #ffffff;
+    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
+/* Navbar Improvements */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 8%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(15px);
+    z-index: 2000;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    margin-left: 2.5rem;
+    font-weight: 600;
+    transition: var(--transition);
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+
+/* Hero Section: Split Layout */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: var(--white);
+    padding: 0 8%;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+    width: 100%;
+}
+
+.badge {
+    background: #dbeafe;
+    color: var(--accent);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 500px;
+    margin-bottom: 2rem;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 30px;
+    transform: rotate(2deg);
+    transition: var(--transition);
+    box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.hero-image img:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+
+/* Buttons */
+
+.btn {
+    padding: 14px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    transition: var(--transition);
+    margin-right: 15px;
+}
+
+.primary {
+    background: var(--accent);
+    color: var(--white);
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 0.2);
+}
+
+.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(59, 130, 246, 0.3);
+}
+
+.secondary {
+    border: 2px solid #e2e8f0;
+    color: var(--primary);
+}
+
+.secondary:hover {
+    background: #f1f5f9;
+}
+
+
+/* Skills & CV */
+
+.section {
+    padding: 100px 8%;
+}
+
+.alt-bg {
+    background: var(--bg-light);
+}
+
+.cv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.cv-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+.skill-bar {
+    margin-bottom: 20px;
+}
+
+.skill-bar span {
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.progress {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    margin-top: 8px;
+    position: relative;
+}
+
+.progress::after {
+    content: '';
+    position: absolute;
+    height: 100%;
+    background: var(--accent);
+    border-radius: 10px;
+    left: 0;
+}
+
+
+/* Contact Section / Footer */
+
+.footer {
+    background: var(--primary);
+    color: var(--white);
+    padding: 100px 8% 40px;
+}
+
+.footer-cta {
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 60px;
+}
+
+.main-email {
+    font-size: 2.5rem;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 800;
+    display: block;
+    margin: 30px 0;
+    transition: var(--transition);
+}
+
+.main-email:hover {
+    color: var(--accent);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.social-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    color: var(--white);
+}
